@@ -30,3 +30,7 @@ python evaluate.py moco/config/moco_config.yaml
 <p align="center">
   <img src="artifacts/moco.webp" alt="Cosine similarity matrix between embeddings of two augmented views of Caltech-256 validation images, with high values on the diagonal.">
 </p>
+
+Unlike the original paper, which uses a ResNet-50 encoder, this implementation uses a [ViT](https://arxiv.org/abs/2010.11929), the backbone later studied in [MoCo v3](https://arxiv.org/abs/2104.02057).
+
+The animation above was made with [Manim](https://www.manim.community/).
